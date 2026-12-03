@@ -1,0 +1,8 @@
+# Path configuration of the single-cell pipeline, read by code/sc_paths.py (every notebook and figure script).
+# ${VAR} is an environment variable: the Slurm scripts set them from slurm/config.sh. For interactive use export them
+# yourself, or point SF3B1_PATHS at a copy of this file with literal paths.
+output_notebooks: ${SF3B1_OUT}    # output tree of this run: notebook outputs, figures, tables
+cnmf_base:        ${SF3B1_CNMF}   # holds cnmf_module_analysis_d4d6d9/cnmf/ (the cNMF factorization, reused)
+raw_root:         ${SF3B1_DATA}   # holds output/ (cyto: counts, guide assignments, mapping stats) and metadata/
+gmt_dir:          ${SF3B1_GMT}    # gene-set libraries (.gmt) and the GO / Reactome hierarchy files
+panels_base:      ${SF3B1_OUT}    # the figures are written under here

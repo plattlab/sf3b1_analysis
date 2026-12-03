@@ -1,0 +1,37 @@
+# Tracked: code, notebooks (without outputs), configs, Slurm scripts, environment.yml and the cyto inputs in metadata/.
+# Not tracked: data, results and site settings (README: where the inputs come from).
+
+# ── inputs and results ───────────────────────────────────────────────────────────────────────────────────────────────
+/data/
+/output/
+/output_notebooks*/
+/cnmf/
+/gmt/
+/logs/
+/metadata/*
+!/metadata/737K-fixed-rna-profiling.txt
+!/metadata/gene_probes_v1.txt
+!/metadata/guide_library_truncated_anchor_truncated.txt
+!/metadata/pegRNA_names.csv
+
+# ── site settings (slurm/config.sh sources it) ─────────────────────────────────────────────────────────────────────────────
+config.local.sh
+
+# ── Python / Jupyter ─────────────────────────────────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.executed.ipynb
+.venv/
+venv/
+*.egg-info/
+
+# ── Slurm / OS / editors ─────────────────────────────────────────────────────────────────────────────────────────────
+slurm-*.out
+slurm-*.err
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/

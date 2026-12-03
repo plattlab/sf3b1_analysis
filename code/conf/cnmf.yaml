@@ -1,0 +1,27 @@
+# Hydra config of the cNMF factorization (code/run_cnmf.py) and the d9old projection
+# (code/project_biol_replicate.py): the MOI-1 cells of d4, d6 and d9 (data/), the run folder (paths/).
+defaults:
+  - _self_
+  - data: moi1_d4d6d9
+  - paths: cnmf_d4d6d9
+  - hydra: default
+
+task_name: "cnmf"
+
+# ── Step to run ───────────────────────────────────────────────────────────────
+step: prepare   # prepare | factorize | combine | k_selection | consensus
+
+# ── cNMF run identity ─────────────────────────────────────────────────────────
+name: cnmf      # subdirectory name under paths.output_dir
+
+# ── Factorisation parameters ──────────────────────────────────────────────────
+k_grid: [2,5,7,10,12,15,17,20,22,25,30,35,40,45,50,60]
+n_iter: 50
+n_hvg: 5000
+seed: 42
+max_iter: 400
+
+# ── Consensus parameters ──────────────────────────────────────────────────────
+density_threshold: 2.0
+local_neighborhood_size: 0.30
+consensus_k: null

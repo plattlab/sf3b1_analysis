@@ -1,0 +1,4 @@
+# cNMF run location: <SF3B1_CNMF>/cnmf_module_analysis_d4d6d9/<name> (slurm/config.sh sets SF3B1_CNMF).
+root_dir: ${oc.env:SF3B1_CNMF}
+output_dir: ${paths.root_dir}/cnmf_module_analysis_d4d6d9
+log_dir: ../logs/                 # Hydra run logs; the submit scripts run from code/, so <repo>/logs/

@@ -1,0 +1,6 @@
+# cNMF training input: the MOI = 1 cells of notebook 3 (the published factorization was trained on these cells).
+raw_path: ${oc.env:SF3B1_OUT}/3_perturbation_effect_analysis/combined_moi1_with_mixscape_annotations.h5ad
+
+# Day filter: all days except d9old
+days: [d4, d6, d9]
+day_column: day
